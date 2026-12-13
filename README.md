@@ -4,6 +4,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/AAAI%202027-Accepted-b31b1b?style=flat-square" alt="AAAI 2027 Accepted" />
+  <a href="https://arxiv.org/abs/2604.16056"><img src="https://img.shields.io/badge/arXiv-2604.16056-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv" /></a>
   <img src="https://img.shields.io/badge/Paradigm-Training--Free-0e8a16?style=flat-square" alt="Training-Free" />
   <img src="https://img.shields.io/badge/Benchmark-LibriSpeech--Edit-1f6feb?style=flat-square" alt="LibriSpeech-Edit" />
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+" />
@@ -15,7 +16,7 @@
   <a href="#-highlights">Highlights</a> •
   <a href="#-installation">Installation</a> •
   <a href="#-quick-start">Quick Start</a> •
-  <a href="#-benchmark--evaluation">Benchmark</a> •
+  <a href="#-benchmark">Benchmark</a> •
   <a href="#-citation">Citation</a>
 </p>
 
@@ -23,7 +24,7 @@
 
 ---
 
-> **Official implementation** of **"AST: Adaptive, Seamless, and Training-Free Precise Speech Editing"** (*Accepted by AAAI 2027*), alongside the **LibriSpeech-Edit** benchmark and the **WDTW** evaluation suite.
+> **Official implementation** of **"[AST: Adaptive, Seamless, and Training-Free Precise Speech Editing](https://arxiv.org/abs/2604.16056)"** (*Accepted by AAAI 2027*), alongside the **LibriSpeech-Edit** benchmark and the **WDTW** evaluation suite.
 
 ## 📣 News
 
